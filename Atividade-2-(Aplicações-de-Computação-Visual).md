@@ -1,6 +1,6 @@
 ## Introdução
 
-Neste post iremos abordar um pouco sobre as subáreas da Computação Visual e demonstrar alguns exemplos de suas aplicações.
+Neste _post_ iremos abordar um pouco sobre as subáreas da Computação Visual e demonstrar alguns exemplos de suas aplicações.
 
 ## Computação Gráfica
 
@@ -8,7 +8,7 @@ Computação Gráfica é a subárea da Computação Visual responsável pela ger
 
 Um exemplo de aplicação é a criação de interfaces gráficas para usuários ou _Graphical User Interface_ (GUI) onde imagens, ícones, objetos gráficos e menus são usados em conjunto para realização de um ambiente amigável para que a experiência do usuário no software em geral e/ou em ferramentas específicas sejam mais fáceis e agradáveis.
 
-No processo de design dessas interfaces gráficas é preciso pensar bastante no sistema da aplicação, e no melhor jeito em que os seus elementos devem ser organizados e distribuídos na tela. É importante que essas distribuições atendam todas as funcionalidades requeridas, satisfazendo os objetivos, restrições do projeto e ao mesmo tempo que se preocupando com a estética geral. O design de um produto é, geralmente, um dos fatores que mais influencia na aceitação do software no mercado.
+No processo de design dessas interfaces gráficas é preciso pensar bastante no sistema da aplicação, e no melhor jeito em que os seus elementos devem ser organizados e distribuídos na tela. É importante que essas distribuições atendam todas as funcionalidades requeridas, satisfazendo os objetivos, restrições do projeto e ao mesmo tempo que se preocupando com a estética geral. O design de um produto é, geralmente, um dos fatores que mais influencia na aceitação do _software_ no mercado.
 
 
 ## Visão Computacional
@@ -19,7 +19,7 @@ A navegação consiste no uso de mapas para definir os possíveis caminhos para 
 
 A percepção do ambiente é fundamental para o funcionamento desta tecnologia, evitando possíveis colisões com objetos em seu trajeto. Dados obtidos pelo uso de câmeras, sensores, GPS, áudio e etc. são utilizados como entradas para uma rede neural (ANN), que a partir dos inputs determina as trajetórias dos objetos para determinar futuros movimentos.  Existem também, por exemplo, outras alternativas de aplicações para a percepção do ambiente, como _Detection and Tracking of Moving Objects_ (DATMO) para lidar com obstáculos no percurso e sistemas e _vision only_ da Tesla que substituiu o uso de sensores ultrassônicos por câmeras.
 
-Carros autônomos utilizam de sistemas elétricos para o controle do volante e da velocidade do veículo e também a partir de sistemas de monitoramento, identificar quão atento o motorista está. Uma das maiores dificuldades desta tecnologia é prever o comportamento de outros, o que traz a importância do monitoramento do motorista, que, apesar de não precisar estar ao volante o tempo inteiro, deve estar preparado para eventuais falhas. 
+Carros autônomos também  utilizam de sistemas de monitoramento para identificar quão atento o motorista está. Uma das maiores dificuldades desta tecnologia é prever o comportamento de outros, o que traz a importância do monitoramento do motorista, que, apesar de não precisar estar ao volante o tempo inteiro, deve estar preparado para eventuais falhas. 
 
 ## Processamento de Imagens
 
