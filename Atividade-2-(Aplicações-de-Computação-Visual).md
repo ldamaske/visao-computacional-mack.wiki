@@ -8,7 +8,7 @@ Computação Gráfica é a subárea da Computação Visual responsável pela ger
 
 Um exemplo de aplicação é a criação de interfaces gráficas para usuários ou _Graphical User Interface_ (GUI) onde imagens, ícones, objetos gráficos e menus são usados em conjunto para realização de um ambiente amigável para que a experiência do usuário no software em geral e/ou em ferramentas específicas sejam mais fáceis e agradáveis.
 
-No processo de design dessas interfaces gráficas é preciso pensar bastante no sistema da aplicação, e no melhor jeito em que os seus elementos devem ser organizados e distribuídos na tela. É importante que essas distribuições atendam todas as funcionalidades requeridas, satisfazendo os objetivos, restrições do projeto e ao mesmo tempo que se preocupando com a estética geral. O design de um produto é, geralmente, um dos fatores que mais influencia na aceitação do _software_ no mercado.
+No processo de design dessas interfaces gráficas é preciso pensar bastante no sistema da aplicação, e no melhor jeito em que os seus elementos devem ser organizados e distribuídos na tela. É importante que essas distribuições atendam todas as funcionalidades requeridas, satisfazendo os objetivos, restrições do projeto e ao mesmo tempo se preocupando com a estética geral. O design de um produto é, geralmente, um dos fatores que mais influencia na aceitação do _software_ no mercado.
 
 
 ## Visão Computacional
