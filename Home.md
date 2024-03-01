@@ -1,0 +1,10 @@
+## Membros
+| Nome | RA |
+| ----------- | ----------- |
+| Lucas Damasceno da Cunha Lima | 10389222 |
+| Thiago Aidar Figueiredo | 10389723 |
+
+## Páginas
+###  [Atividade 1 (O que é Computação Visual?)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-1-(O-que-%C3%A9-Computa%C3%A7%C3%A3o-Visual%3F))
+
+### [Atividade 2 (Aplicações de Computação Visual)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-2-(Aplica%C3%A7%C3%B5es-de-Computa%C3%A7%C3%A3o-Visual))
