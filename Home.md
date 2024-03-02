@@ -1,4 +1,4 @@
-Esta wiki é destinada ao blog sobre tópicos relacionadas a matéria de Computação Visual durante o sétimo semestre de Ciência da Computação da Universidade Presbiteriana Mackenzie.
+Esta wiki é destinada ao blog sobre tópicos relacionadas à matéria de Computação Visual durante o sétimo semestre de Ciência da Computação da Universidade Presbiteriana Mackenzie.
 
 ## Membros
 | Nome | RA |
