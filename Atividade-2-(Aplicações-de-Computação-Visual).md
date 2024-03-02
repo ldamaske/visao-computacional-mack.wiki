@@ -36,3 +36,4 @@ Ao reconhecer uma face, o dispositivo determina as dimensões faciais e extrai a
 * [Geekforgeeks - Computer Graphics](https://www.geeksforgeeks.org/computer-graphics-2/)
 * [Wikipedia - Computer Vision](https://pt.wikipedia.org/wiki/Vis%C3%A3o_computacional)
 * [IBM - O que é Computer Vision](https://www.ibm.com/br-pt/topics/computer-vision)
+* [Wikipedia - Self-driving car](https://en.wikipedia.org/wiki/Self-driving_car)
