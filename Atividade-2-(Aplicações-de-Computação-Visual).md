@@ -28,3 +28,11 @@ Processamento de Imagens é a subárea da Computação Visual responsável em pr
 A aplicação de detecção facial engloba técnicas de segmentação, extração  e verificação de faces dentro de uma determinada área de atuação. O método geral usufrui de características faciais, sendo elas, o tom da pele, curvatura, formato do rosto e suas características gerais (como olhos, boca, etc.).
 
 Ao reconhecer uma face, o dispositivo determina as dimensões faciais e extrai as informações da imagem obtida pelo sensor de imagem. É preciso, antecipadamente, extrair as variedades de tons de pele das amostras para então criar um filtro de tons que será usado para filtrar somente as formas morfológicas do rosto. E então, após a remoção de cores da imagem usando o filtro, é obtido as bordas e morfologia da face que será posta em análise. Por fim, os componentes de um rosto e suas dimensões são utilizados para o reconhecimento facial.
+
+## Referências
+
+* [Wikipedia - Digital Image Processing](https://en.wikipedia.org/wiki/Digital_image_processing)
+* [Wikipedia - Computer Graphics](https://en.wikipedia.org/wiki/Computer_graphics)
+* [Geekforgeeks - Computer Graphics](https://www.geeksforgeeks.org/computer-graphics-2/)
+* [Wikipedia - Computer Vision](https://pt.wikipedia.org/wiki/Vis%C3%A3o_computacional)
+* [IBM - O que é Computer Vision](https://www.ibm.com/br-pt/topics/computer-vision)
