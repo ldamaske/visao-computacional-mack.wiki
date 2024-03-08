@@ -4,4 +4,4 @@
 **Atividades**
 * [Atividade 1 (O que é Computação Visual)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-1-(O-que-%C3%A9-Computa%C3%A7%C3%A3o-Visual%3F))
 * [Atividade 2 (Aplicações de Computação Visual)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-2-(Aplica%C3%A7%C3%B5es-de-Computa%C3%A7%C3%A3o-Visual))
-* [Atividade 3 - Formatos de Imagem](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-3-(Formatos-de-Imagem))
+* [Atividade 3 (Formatos de Imagem)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-3-(Formatos-de-Imagem))
