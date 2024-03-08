@@ -11,4 +11,4 @@ Esta wiki é destinada ao blog sobre tópicos relacionadas à matéria de Comput
 
 ### [Atividade 2 (Aplicações de Computação Visual)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-2-(Aplica%C3%A7%C3%B5es-de-Computa%C3%A7%C3%A3o-Visual))
 
-### [Atividade 3 - Formatos de Imagem](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-3:-Formatos-de-imagem)
+### [Atividade 3 (Formatos de Imagem)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-3-(Formatos-de-Imagem))
