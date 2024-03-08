@@ -1,4 +1,3 @@
-# Atividade 3:  Formatos de Imagem
 _Sabendo disso, escolha um formato de arquivo de imagem e descreva como o conteúdo do arquivo é organizado. Na descrição, detalhe as principais seções do formato de arquivo de imagem escolhido._
 
 ## **Formato escolhido: PNG**
@@ -42,6 +41,3 @@ Fonte: Própria
 * http://vision.ime.usp.br/~cejnog/librealsense/examples/third_party/stb_image.h (Acesso em 08/03/2024)
 * https://learnopengl.com/ (Acesso em: 08/03/2024)
 * https://registry.khronos.org/OpenGL-Refpages/gl4/html/glTexImage2D.xhtml (Acesso em: 08/03/2024)
-
-
-
