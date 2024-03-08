@@ -1,6 +1,12 @@
-_Sabendo disso, escolha um formato de arquivo de imagem e descreva como o conteúdo do arquivo é organizado. Na descrição, detalhe as principais seções do formato de arquivo de imagem escolhido._
+## Membros
+| Nome | RA |
+| ----------- | ----------- |
+| Lucas Damasceno da Cunha Lima | 10389222 |
+| Thiago Aidar Figueiredo | 10389723 |
 
 ## **Formato escolhido: PNG**
+
+_Sabendo disso, escolha um formato de arquivo de imagem e descreva como o conteúdo do arquivo é organizado. Na descrição, detalhe as principais seções do formato de arquivo de imagem escolhido._
 
 ### Descrição geral:
 O formato Portable Network Graphic Format (PNG), de tipo bitmap, suporta de 1 a 48 bits de cores, possuindo a variante LZ77 de compressão e tamanho máximo de 2Gx2G pixels por imagem. É usado para armazenar e transmitir imagens bitmapped, não permite múltiplas imagens por arquivo e tem big-endian como formato numérico.
