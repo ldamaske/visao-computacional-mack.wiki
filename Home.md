@@ -14,3 +14,7 @@ Esta wiki é destinada ao blog sobre tópicos relacionadas à matéria de Comput
 ### [Atividade 3 (Formatos de Imagem)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-3-(Formatos-de-Imagem))
 
 ### [Atividade 8 (APIs gráficas)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-8-(APIs-gr%C3%A1ficas))
+
+### [Atividade 9 (Transformações)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-9-(Transforma%C3%A7%C3%B5es))
+
+### [Atividade 10 (NPR)](https://github.com/staplestable/visao-computacional-mack/wiki/Atividade-10-(NPR))
