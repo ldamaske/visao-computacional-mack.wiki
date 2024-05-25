@@ -9,7 +9,7 @@
 Non Photorealistic Rendering ou NPR, é a área que consiste em estilizar as renderizações de maneira específica, de forma que os objetos não pareçam ser de nossa realidade. Uma técnica que entra neste escopo é a de _toon shading_.
 _Toon shading_ é uma técnica de renderização NPR que sombreia objetos com cores constantes e bem delineadas, como se fossem desenhos ao invés de objetos do "mundo real". 
 
-Na figura abaixo é possível visualizar o que se pode obter aplicando a técnica de _toon shading_. A imagem do lado esquerdo mostra uma arma de raio com iluminação difusa e especular comum, já o lado direito mostra uma versão equivalente com a técnica _toon shading _aplicada.
+Na figura abaixo é possível visualizar o que se pode obter aplicando a técnica de _toon shading_. A imagem do lado esquerdo mostra uma arma de raio com iluminação difusa e especular comum, já o lado direito mostra uma versão equivalente com a técnica _toon shading_ aplicada.
 
 <img alt="Toon Shading" src="https://developer.download.nvidia.com/CgTutorial/elementLinks/fig9_3.jpg" width="500" class="center">
 
