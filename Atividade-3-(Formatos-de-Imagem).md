@@ -28,7 +28,7 @@ Dessa maneira, todo arquivo PNG conterá obrigatoriamente uma assinatura e os ch
 ## Desafio opcional
 _Desenvolva um programa em C que lê o conteúdo de um arquivo no formato da imagem escolhida por você e exibe todas as informações do arquivo (assinatura, cabeçalho, dados, etc.) em modo texto._
 
-O código do desafio opcional está disponível neste [link](https://github.com/staplestable/visao-computacional-mack/tree/main/atividade3). Após a leitura de um arquivo PNG (“RAPOSA.PNG” disponível no repositório), foi gerado o arquivo de texto “image_data.txt”, que contém a representação da imagem em hexadecimal em texto. Na primeira linha, está contida a assinatura de PNG e em seguida estão os chunks, que estão dispostos por tipo de chunk, seu tamanho, dados e CRC. Para acessar o arquivo de texto gerado, clique [aqui](https://github.com/staplestable/visao-computacional-mack/blob/main/atividade3/build/image_data.txt).
+O código do desafio opcional está disponível neste [link](https://github.com/ldamaske/visao-computacional-mack/tree/main/atividade3). Após a leitura de um arquivo PNG (“RAPOSA.PNG” disponível no repositório), foi gerado o arquivo de texto “image_data.txt”, que contém a representação da imagem em hexadecimal em texto. Na primeira linha, está contida a assinatura de PNG e em seguida estão os chunks, que estão dispostos por tipo de chunk, seu tamanho, dados e CRC. Para acessar o arquivo de texto gerado, clique [aqui](https://github.com/ldamaske/visao-computacional-mack/blob/main/atividade3/build/image_data.txt).
 
 ## Desafio opcional++
 
