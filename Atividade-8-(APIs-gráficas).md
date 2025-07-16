@@ -14,7 +14,7 @@ O OpenGL é multiplataforma, devido a vínculos a outras linguagens como WebGL,W
 
 A pipeline gráfica é representada de forma abstrata pelos desenvolvedores da API da seguinte maneira:
 
-![pipeline](https://github.com/staplestable/visao-computacional-mack/assets/88636387/e0d34eab-4076-4f25-95d3-9ea0d59e87fb)
+![pipeline](https://github.com/ldamaske/visao-computacional-mack/assets/88636387/e0d34eab-4076-4f25-95d3-9ea0d59e87fb)
 
 Fonte: [LearnOpenGL](https://learnopengl.com/Getting-started/Hello-Triangle)
 
